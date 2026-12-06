@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Dark Theme Override — Navy + Purple + Gold
+   Load AFTER style.css:
+     <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="style-dark.css" />
+   Palette roles (60-30-10):
+     60% Deep Navy background (#101A2E)  — trust & technology
+     30% Navy/Purple surfaces (#182642 → #2D2150) — creativity
+     10% Soft Gold accents (#E8C97A)     — hope & quality
+   ========================================================================== */
+
+:root {
+  /* Darkens native UI: scrollbars, select dropdowns, autofill */
+  color-scheme: dark;
+
+  /* 60% Primary Background — deep navy */
+  --bg-main: #101A2E;
+
+  /* 30% Secondary Surfaces — navy blending into deep purple */
+  --bg-surface: #182642;
+  --bg-gold-tint: #2D2150;
+  --surface-gradient: linear-gradient(135deg, #182642 0%, #2D2150 100%);
+
+  /* 10% Primary Accent — soft gold (light enough to pass contrast on navy) */
+  --accent: #E8C97A;
+  --accent-hover: #F2DB9C;
+  --accent-text: #101A2E;
+
+  /* Typography & Borders */
+  --text-primary: #F4F1E8;
+  --text-secondary: #B9C0D4;
+  --border-subtle: rgba(232, 201, 122, 0.18);
+  --border-strong: #E8C97A;
+
+  /* Alert & Success States (lightened for dark backgrounds) */
+  --danger: #F2938C;
+  --danger-bg: rgba(242, 147, 140, 0.12);
+  --success: #8CD9A8;
+  --success-bg: rgba(140, 217, 168, 0.12);
+}
+
+/* Subtle twilight gradient so navy melts into purple down the page */
+body {
+  background: linear-gradient(180deg, #101A2E 0%, #16203C 55%, #1C1A3E 100%);
+  background-attachment: fixed;
+}
+
+/* Sticky header: translucent navy instead of cream */
+.header {
+  background-color: rgba(16, 26, 46, 0.88);
+}
+
+/* Deeper shadows read better on dark surfaces */
+.card,
+.case-study,
+.contact-form,
+.hero-portrait {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card:hover {
+  box-shadow: 0 12px 32px rgba(232, 201, 122, 0.12);
+}
+
+/* Gold-tinted UI fragments that were hardcoded for the light theme */
+.btn-secondary:hover {
+  background-color: rgba(232, 201, 122, 0.12);
+}
+
+.card-metric {
+  color: var(--text-primary);
+  background-color: rgba(232, 201, 122, 0.14);
+}
+
+.tag {
+  color: var(--text-primary);
+  background-color: rgba(45, 33, 80, 0.75);
+  border-color: rgba(232, 201, 122, 0.4);
+}
+
+.card-icon {
+  background-color: rgba(232, 201, 122, 0.12);
+  border-color: rgba(232, 201, 122, 0.35);
+}
+
+/* Form fields: dark wells that brighten on focus */
+input,
+textarea,
+select {
+  background-color: rgba(16, 26, 46, 0.6);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  background-color: #1C2A4A;
+}

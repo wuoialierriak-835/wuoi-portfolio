@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wuoi — Portfolio | Alier Riak Wuoi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style-dark.css" media="(prefers-color-scheme: dark)" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a href="index.html" class="brand-wordmark" aria-label="Wuoi — Home">
+        <span class="wordmark-title">Wuoi<span class="wordmark-dot">.</span></span>
+        <span class="wordmark-sub">Web Developer &amp; Designer</span>
+      </a>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="btn-primary btn-sm">Contact</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <span class="eyebrow">Web Development &bull; UI Structure &bull; Accessibility</span>
+          <h1 id="hero-heading">Building clear, fast, and accessible websites that <span class="highlight">solve real problems.</span></h1>
+          <p class="lead">
+            I am Alier Riak Wuoi. A web developer and designer crafting semantic HTML5, modern CSS layouts, and usability-focused interfaces that load quickly and read effortlessly on any screen.
+          </p>
+          <div class="hero-actions">
+            <a href="work.html" class="btn-primary">View My Work <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a href="about.html" class="text-link">Read my story <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-highlights">
+            <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> WCAG AA Contrast &amp; Semantics</span>
+            <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Mobile-First Speed</span>
+            <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Layout &amp; UX Audits</span>
+          </div>
+        </div>
+        <div class="hero-media">
+            <img src="images/wuoi.jpg" alt="Portrait of Alier Riak Wuoi" class="hero-portrait" />
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- What I Do Section -->
+      <section id="capabilities" class="section" aria-labelledby="capabilities-heading">
+        <h2 id="capabilities-heading">How I Help Teams &amp; Businesses</h2>
+        <p class="section-intro">
+          From launching lightweight personal or business sites to untangling crowded layouts and clunky mobile flows, every build prioritizes clarity first.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+              <h3>Responsive Front-End Builds</h3>
+              <p>Clean semantic HTML5 and CSS Grid/Flexbox pages engineered for predictable spacing, fast loads, and accessible keyboard navigation.</p>
+            </div>
+            <a href="work.html" class="text-link">See build case studies <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-columns-gap"></i></span>
+              <h3>Layout &amp; Flyer-to-Web Rebuilds</h3>
+              <p>Turning dense print flyers, spreadsheets, or cluttered pages into structured web layouts with unmistakable visual hierarchy.</p>
+            </div>
+            <a href="work.html#shop-rebuild" class="text-link">Inspect shop rebuild <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-universal-access"></i></span>
+              <h3>UI &amp; Accessibility Audits</h3>
+              <p>Spotlighting contrast shortfalls, cramped tap targets, and confusing user steps with practical fixes you can ship right away.</p>
+            </div>
+            <a href="work.html#mobile-money" class="text-link">Read UI audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- Projects Preview Section -->
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <div class="card-grid">
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-person-badge"></i></span>
+              <h3>Personal Bio Webpage (SCS)</h3>
+              <p>A responsive portfolio built with semantic HTML5 and CSS Grid, passing WCAG AA contrast checks.</p>
+              <p class="card-metric"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Outcome: 100% Lighthouse accessibility score with zero layout shifts.</p>
+            </div>
+            <a href="work.html#scs-bio" class="text-link">Read case study <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-shop"></i></span>
+              <h3>Local Shop Layout Rebuild</h3>
+              <p>Redesigned a cluttered local flyer into a scannable layout using alignment, proximity, and white space.</p>
+              <p class="card-metric"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Outcome: Faster scanning of hours, prices, and store info on mobile.</p>
+            </div>
+            <a href="work.html#shop-rebuild" class="text-link">Read case study <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <h3>Mobile Money UI Audit</h3>
+              <p>Streamlined a mobile payment flow to prioritize primary actions and improve thumb tap targets.</p>
+              <p class="card-metric"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Outcome: 48px+ touch targets and clearer transaction confirmation steps.</p>
+            </div>
+            <a href="work.html#mobile-money" class="text-link">Read case study <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- Quick Contact Section -->
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Start a Conversation</h2>
+        <p class="section-intro">
+          Have a website, redesign, or usability audit in mind? Send a quick note below—I reply within 24–48 hours—or visit the <a href="contact.html" class="text-link">full contact page</a>.
+        </p>
+
+        <form id="home-contact-form" class="contact-form" action="#" method="post" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Amina Hassan" required />
+            <p id="home-name-error" class="alert-message" role="alert">
+              <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i> Please enter your name so I know who to reply to.
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="home-email-error" required />
+            <p id="home-email-error" class="alert-message" role="alert">
+              <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i> Please enter a valid email address (for example, name@domain.com).
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell me about what you are building, your goals, and any timeline..." required></textarea>
+            <p id="home-message-error" class="alert-message" role="alert">
+              <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i> Please include a brief note about what you need help with.
+            </p>
+          </div>
+
+          <div>
+            <button type="submit" class="btn-primary"><i class="bi bi-send" aria-hidden="true"></i> Send Message</button>
+          </div>
+
+          <div id="home-form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Alier Riak Wuoi. All rights reserved.</p>
+      <nav class="nav" aria-label="Footer Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById("home-contact-form");
+      const nameInput = document.getElementById("name");
+      const emailInput = document.getElementById("email");
+      const messageInput = document.getElementById("message");
+      const nameError = document.getElementById("home-name-error");
+      const emailError = document.getElementById("home-email-error");
+      const messageError = document.getElementById("home-message-error");
+      const statusBox = document.getElementById("home-form-status");
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      function setError(input, errorEl, show) {
+        input.setAttribute("aria-invalid", show ? "true" : "false");
+        errorEl.classList.toggle("is-visible", show);
+      }
+
+      function validateEmailField() {
+        const val = emailInput.value.trim();
+        const invalid = val.length > 0 && !emailPattern.test(val);
+        setError(emailInput, emailError, invalid);
+        return !invalid && val.length > 0;
+      }
+
+      emailInput.addEventListener("blur", validateEmailField);
+      emailInput.addEventListener("input", function () {
+        if (emailError.classList.contains("is-visible")) {
+          validateEmailField();
+        }
+      });
+
+      nameInput.addEventListener("input", function () {
+        if (nameError.classList.contains("is-visible") && nameInput.value.trim()) {
+          setError(nameInput, nameError, false);
+        }
+      });
+
+      messageInput.addEventListener("input", function () {
+        if (messageError.classList.contains("is-visible") && messageInput.value.trim()) {
+          setError(messageInput, messageError, false);
+        }
+      });
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const nameOk = nameInput.value.trim().length > 0;
+        const emailVal = emailInput.value.trim();
+        const emailOk = emailVal.length > 0 && emailPattern.test(emailVal);
+        const messageOk = messageInput.value.trim().length > 0;
+
+        setError(nameInput, nameError, !nameOk);
+        setError(emailInput, emailError, !emailOk);
+        setError(messageInput, messageError, !messageOk);
+
+        if (!nameOk || !emailOk || !messageOk) {
+          statusBox.className = "form-status is-error";
+          statusBox.textContent = "Please check the highlighted fields above before sending.";
+          const firstInvalid = [nameInput, emailInput, messageInput].find((el) => el.getAttribute("aria-invalid") === "true");
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+
+        const subject = encodeURIComponent("Portfolio Inquiry from " + nameInput.value.trim());
+        const body = encodeURIComponent(
+          "Name: " + nameInput.value.trim() + "\nEmail: " + emailVal + "\n\nMessage:\n" + messageInput.value.trim()
+        );
+
+        statusBox.className = "form-status is-success";
+        statusBox.innerHTML =
+          'Draft ready! Your email client should open, or you can email <a href="mailto:wuoialierriak@gmail.com?subject=' +
+          subject +
+          "&body=" +
+          body +
+          '" class="text-link">wuoialierriak@gmail.com</a> directly.';
+        window.location.href = "mailto:wuoialierriak@gmail.com?subject=" + subject + "&body=" + body;
+      });
+    })();
+  </script>
+</body>
+</html>
