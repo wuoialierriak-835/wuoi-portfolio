@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Stylized smartphone showing a mobile money transfer confirmation screen">
+  <rect width="1200" height="600" fill="#FAF5EB"/>
+  <!-- Phone -->
+  <rect x="470" y="40" width="260" height="520" rx="34" fill="#1E1E1E"/>
+  <rect x="482" y="52" width="236" height="496" rx="24" fill="#FFFFFF"/>
+  <rect x="560" y="62" width="80" height="12" rx="6" fill="#1E1E1E"/>
+  <!-- App header -->
+  <rect x="482" y="86" width="236" height="56" fill="#8F6814"/>
+  <rect x="505" y="106" width="110" height="14" rx="7" fill="#FFFFFF"/>
+  <!-- Amount -->
+  <rect x="520" y="170" width="160" height="34" rx="8" fill="#1E1E1E" opacity="0.9"/>
+  <rect x="540" y="218" width="120" height="10" rx="5" fill="#464642" opacity="0.5"/>
+  <!-- Recipient card -->
+  <rect x="505" y="252" width="190" height="64" rx="10" fill="#FAF5EB" stroke="#1E1E1E" stroke-opacity="0.12"/>
+  <circle cx="535" cy="284" r="16" fill="#E8C97A"/>
+  <rect x="562" y="270" width="100" height="11" rx="5" fill="#1E1E1E" opacity="0.8"/>
+  <rect x="562" y="291" width="80" height="9" rx="4" fill="#464642" opacity="0.5"/>
+  <!-- Success check -->
+  <circle cx="600" cy="384" r="40" fill="#166534" opacity="0.14"/>
+  <path d="M 582 384 L 595 398 L 620 370" fill="none" stroke="#166534" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Confirm button (large tap target) -->
+  <rect x="505" y="450" width="190" height="52" rx="12" fill="#8F6814"/>
+  <rect x="552" y="471" width="96" height="10" rx="5" fill="#FFFFFF"/>
+  <!-- Side annotations: tap target rings -->
+  <circle cx="300" cy="300" r="56" fill="none" stroke="#8F6814" stroke-width="6" stroke-dasharray="14 12"/>
+  <circle cx="300" cy="300" r="22" fill="#E8C97A"/>
+  <rect x="245" y="385" width="110" height="12" rx="6" fill="#464642" opacity="0.5"/>
+  <circle cx="900" cy="300" r="56" fill="none" stroke="#8F6814" stroke-width="6" stroke-dasharray="14 12"/>
+  <path d="M 880 300 L 894 314 L 922 284" fill="none" stroke="#8F6814" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="845" y="385" width="110" height="12" rx="6" fill="#464642" opacity="0.5"/>
+</svg>

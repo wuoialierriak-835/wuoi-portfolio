@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Illustration of school email, fee tracker spreadsheet, and separated Wi-Fi networks">
+  <rect width="1200" height="600" fill="#FAF5EB"/>
+  <!-- Spreadsheet panel -->
+  <rect x="120" y="100" width="500" height="400" rx="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="120" y="100" width="500" height="56" rx="14" fill="#166534" opacity="0.75"/>
+  <rect x="120" y="142" width="500" height="14" fill="#FFFFFF"/>
+  <rect x="148" y="120" width="170" height="16" rx="8" fill="#FFFFFF"/>
+  <!-- Grid rows -->
+  <g stroke="#1E1E1E" stroke-opacity="0.1">
+    <line x1="150" y1="200" x2="590" y2="200"/>
+    <line x1="150" y1="250" x2="590" y2="250"/>
+    <line x1="150" y1="300" x2="590" y2="300"/>
+    <line x1="150" y1="350" x2="590" y2="350"/>
+    <line x1="150" y1="400" x2="590" y2="400"/>
+    <line x1="150" y1="450" x2="590" y2="450"/>
+  </g>
+  <rect x="150" y="175" width="140" height="12" rx="6" fill="#1E1E1E" opacity="0.8"/>
+  <rect x="330" y="175" width="90" height="12" rx="6" fill="#1E1E1E" opacity="0.8"/>
+  <rect x="460" y="175" width="90" height="12" rx="6" fill="#1E1E1E" opacity="0.8"/>
+  <!-- paid rows: name, term, status -->
+  <g>
+    <rect x="150" y="220" width="120" height="11" rx="5" fill="#464642" opacity="0.55"/>
+    <rect x="330" y="220" width="70" height="11" rx="5" fill="#464642" opacity="0.4"/>
+    <rect x="460" y="214" width="70" height="24" rx="12" fill="#166534" opacity="0.2"/>
+    <rect x="150" y="270" width="140" height="11" rx="5" fill="#464642" opacity="0.55"/>
+    <rect x="330" y="270" width="70" height="11" rx="5" fill="#464642" opacity="0.4"/>
+    <rect x="460" y="264" width="70" height="24" rx="12" fill="#166534" opacity="0.2"/>
+    <rect x="150" y="320" width="110" height="11" rx="5" fill="#464642" opacity="0.55"/>
+    <rect x="330" y="320" width="70" height="11" rx="5" fill="#464642" opacity="0.4"/>
+    <rect x="460" y="314" width="70" height="24" rx="12" fill="#A61B1B" opacity="0.18"/>
+    <rect x="150" y="370" width="130" height="11" rx="5" fill="#464642" opacity="0.55"/>
+    <rect x="330" y="370" width="70" height="11" rx="5" fill="#464642" opacity="0.4"/>
+    <rect x="460" y="364" width="70" height="24" rx="12" fill="#166534" opacity="0.2"/>
+    <rect x="150" y="420" width="125" height="11" rx="5" fill="#464642" opacity="0.55"/>
+    <rect x="330" y="420" width="70" height="11" rx="5" fill="#464642" opacity="0.4"/>
+    <rect x="460" y="414" width="70" height="24" rx="12" fill="#166534" opacity="0.2"/>
+  </g>
+  <!-- Email / receipt -->
+  <rect x="700" y="100" width="380" height="180" rx="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <path d="M 700 120 L 890 230 L 1080 120" fill="none" stroke="#8F6814" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="730" y="236" width="200" height="12" rx="6" fill="#464642" opacity="0.5"/>
+  <circle cx="1040" cy="140" r="26" fill="#E8C97A"/>
+  <path d="M 1029 140 L 1037 148 L 1052 130" fill="none" stroke="#8F6814" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wi-Fi split -->
+  <g stroke="#8F6814" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M 770 470 Q 810 430 850 470"/>
+    <path d="M 790 495 Q 810 475 830 495"/>
+  </g>
+  <circle cx="810" cy="520" r="8" fill="#8F6814"/>
+  <rect x="745" y="540" width="130" height="11" rx="5" fill="#464642" opacity="0.5"/>
+  <line x1="925" y1="420" x2="925" y2="555" stroke="#1E1E1E" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 10"/>
+  <g stroke="#166534" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M 990 470 Q 1030 430 1070 470"/>
+    <path d="M 1010 495 Q 1030 475 1050 495"/>
+  </g>
+  <circle cx="1030" cy="520" r="8" fill="#166534" opacity="0.8"/>
+  <rect x="965" y="540" width="130" height="11" rx="5" fill="#464642" opacity="0.5"/>
+</svg>

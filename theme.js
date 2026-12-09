@@ -52,3 +52,36 @@
     if (!saved()) apply(null);
   });
 })();
+
+/* Scroll-reveal: fades elements with the .reveal class into view while
+   scrolling. The "js" class gates the effect so content stays visible
+   when JavaScript is disabled. */
+(function () {
+  document.documentElement.classList.add("js");
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var items = document.querySelectorAll(".reveal");
+    if (!items.length) return;
+
+    if (!("IntersectionObserver" in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add("is-visible");
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          /* Reveal when entering the viewport, or if already scrolled
+             past it (e.g. after jumping to an anchor link) */
+          if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    for (var j = 0; j < items.length; j++) observer.observe(items[j]);
+  });
+})();

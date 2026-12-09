@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Illustration of a driving school enrolment form, lesson calendar, and promotional video">
+  <rect width="1200" height="600" fill="#FAF5EB"/>
+  <!-- Enrolment form -->
+  <rect x="120" y="90" width="340" height="420" rx="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="120" y="90" width="340" height="70" rx="14" fill="#8F6814"/>
+  <rect x="120" y="146" width="340" height="14" fill="#FFFFFF"/>
+  <rect x="150" y="115" width="180" height="18" rx="9" fill="#FFFFFF"/>
+  <rect x="150" y="195" width="100" height="11" rx="5" fill="#464642" opacity="0.6"/>
+  <rect x="150" y="215" width="280" height="38" rx="8" fill="#FAF5EB" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="150" y="275" width="100" height="11" rx="5" fill="#464642" opacity="0.6"/>
+  <rect x="150" y="295" width="280" height="38" rx="8" fill="#FAF5EB" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="150" y="355" width="100" height="11" rx="5" fill="#464642" opacity="0.6"/>
+  <rect x="150" y="375" width="280" height="38" rx="8" fill="#FAF5EB" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="150" y="440" width="150" height="42" rx="8" fill="#8F6814"/>
+  <rect x="184" y="457" width="82" height="9" rx="4" fill="#FFFFFF"/>
+  <!-- Calendar -->
+  <rect x="520" y="90" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="520" y="90" width="340" height="56" rx="14" fill="#E8C97A" opacity="0.6"/>
+  <rect x="520" y="132" width="340" height="14" fill="#FFFFFF"/>
+  <rect x="550" y="110" width="140" height="16" rx="8" fill="#1E1E1E" opacity="0.85"/>
+  <g fill="#FAF5EB" stroke="#1E1E1E" stroke-opacity="0.1">
+    <rect x="545" y="170" width="60" height="48" rx="6"/>
+    <rect x="615" y="170" width="60" height="48" rx="6"/>
+    <rect x="685" y="170" width="60" height="48" rx="6"/>
+    <rect x="755" y="170" width="60" height="48" rx="6"/>
+    <rect x="545" y="228" width="60" height="48" rx="6"/>
+    <rect x="615" y="228" width="60" height="48" rx="6"/>
+    <rect x="685" y="228" width="60" height="48" rx="6"/>
+    <rect x="755" y="228" width="60" height="48" rx="6"/>
+    <rect x="545" y="286" width="60" height="48" rx="6"/>
+    <rect x="615" y="286" width="60" height="48" rx="6"/>
+    <rect x="685" y="286" width="60" height="48" rx="6"/>
+    <rect x="755" y="286" width="60" height="48" rx="6"/>
+  </g>
+  <rect x="615" y="170" width="60" height="48" rx="6" fill="#8F6814" opacity="0.85"/>
+  <rect x="685" y="228" width="60" height="48" rx="6" fill="#E8C97A"/>
+  <rect x="755" y="286" width="60" height="48" rx="6" fill="#8F6814" opacity="0.85"/>
+  <!-- Car -->
+  <g transform="translate(540 430)">
+    <path d="M 20 60 Q 30 25 75 22 L 160 22 Q 205 25 220 55 L 250 62 Q 262 66 262 80 L 262 95 Q 262 102 255 102 L 10 102 Q 2 102 2 92 L 2 75 Q 2 64 20 60 Z" fill="#1E1E1E"/>
+    <rect x="80" y="32" width="70" height="28" rx="6" fill="#FAF5EB"/>
+    <circle cx="60" cy="102" r="22" fill="#1E1E1E"/>
+    <circle cx="60" cy="102" r="10" fill="#FAF5EB"/>
+    <circle cx="205" cy="102" r="22" fill="#1E1E1E"/>
+    <circle cx="205" cy="102" r="10" fill="#FAF5EB"/>
+    <rect x="95" y="68" width="42" height="18" rx="4" fill="#E8C97A"/>
+  </g>
+  <!-- Video poster -->
+  <rect x="920" y="90" width="160" height="420" rx="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-opacity="0.15"/>
+  <rect x="935" y="105" width="130" height="200" rx="10" fill="#E8C97A" opacity="0.55"/>
+  <circle cx="1000" cy="205" r="38" fill="#8F6814"/>
+  <path d="M 990 186 L 1022 205 L 990 224 Z" fill="#FFFFFF"/>
+  <rect x="940" y="330" width="120" height="14" rx="7" fill="#1E1E1E" opacity="0.85"/>
+  <rect x="940" y="358" width="100" height="10" rx="5" fill="#464642" opacity="0.5"/>
+  <rect x="940" y="378" width="110" height="10" rx="5" fill="#464642" opacity="0.5"/>
+  <rect x="940" y="420" width="90" height="34" rx="8" fill="#8F6814"/>
+  <rect x="958" y="433" width="54" height="8" rx="4" fill="#FFFFFF"/>
+</svg>
